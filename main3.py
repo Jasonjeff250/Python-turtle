@@ -10,8 +10,9 @@ pen.color("blue")
 pen.pensize(3)
 pen.speed(3)
 #shape information
-for i in range(5):
-    pen.forward(150)
-    pen.right(144)
+for i in range(4):
+    pen.forward(90)
+    pen.right(90)
+    
 #finish the drawing
 turtle.done()
